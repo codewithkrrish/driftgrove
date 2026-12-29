@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftgrove"
+version = "1.0.0"
+description = "Grow procedural ASCII landscapes in your terminal from a shareable seed"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Krrish" }]
+keywords = ["ascii-art", "procedural-generation", "terminal", "creative-coding"]
+dependencies = []
+
+[project.scripts]
+driftgrove = "driftgrove.cli:main"
+
+[tool.setuptools]
+packages = ["driftgrove"]
